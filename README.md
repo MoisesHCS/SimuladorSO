@@ -149,6 +149,6 @@ Resultados em `experimentos/` (reproduzir com `--experimento 1`, `2` ou `3`).
 - Prioridades não preemptivo e sem envelhecimento (pode haver espera longa para prioridade baixa).
 - Substituição só FIFO (LRU e Clock não foram implementados).
 - Arquivos de tamanho fixo e alocação contígua; não há permissões nem hierarquia de usuários.
-- Só dois dispositivos, ambos com política FCFS (sem SSTF/SCAN).
+- Só dois dispositivos, ambos com política FCFS.
 - Acesso à memória com acerto não consome tempo.
 - A semente é aceita e registrada, mas as cargas não usam aleatoriedade.
