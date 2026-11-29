@@ -1,0 +1,12 @@
+# Carga pequena para conferir à mão (sugestão: --troca 0).
+processo A 0 1
+thread
+cpu 3
+es disco 2
+cpu 2
+fim
+
+processo B 1 2
+thread
+cpu 4
+fim

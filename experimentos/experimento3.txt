@@ -1,0 +1,9 @@
+Experimento 3: memória com FIFO e número de molduras variável (página de 1024, falta = 5 un.)
+Molduras    Acertos  Faltas  Substit.  Retorno   Tempo
+2                 0      12        10    55.00      77
+3                 3       9         6    47.50      62
+4                 2      10         6    51.00      67
+5                 7       5         0    38.50      42
+6                 7       5         0    38.50      42
+8                 7       5         0    38.50      42
+

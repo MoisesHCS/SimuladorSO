@@ -1,0 +1,21 @@
+# Carga limitada por CPU: surtos longos e nenhuma E/S.
+# formato: veja o comentário de Carga.cs ou o README
+processo P1 0 2
+thread
+cpu 12
+fim
+
+processo P2 1 1
+thread
+cpu 8
+fim
+
+processo P3 2 3
+thread
+cpu 5
+fim
+
+processo P4 3 2
+thread
+cpu 10
+fim

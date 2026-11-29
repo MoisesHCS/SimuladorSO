@@ -1,0 +1,31 @@
+# Carga mista: processo CPU-bound, processo com E/S, processo com duas threads e acessos à memória.
+processo P1 0 3
+thread
+cpu 10
+fim
+
+processo P2 1 1
+thread
+cpu 3
+mem 100
+mem 2000
+es disco 3
+cpu 2
+fim
+
+processo P3 2 2
+thread
+cpu 2
+es terminal 3
+cpu 4
+thread
+cpu 6
+mem 0
+fim
+
+processo P4 4 1
+thread
+cpu 5
+mem 4096
+cpu 1
+fim

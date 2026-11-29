@@ -1,0 +1,34 @@
+# Sequência de páginas 1,2,3,4,1,2,5,1,2,3,4,5 (página de 1024) em P1; P2 só usa CPU.
+# Com FIFO, essa sequência é a que mostra a anomalia de Belady (3 molduras: 9 faltas, 4 molduras: 10).
+processo P1 0 1
+thread
+mem 1124
+cpu 1
+mem 2148
+cpu 1
+mem 3172
+cpu 1
+mem 4196
+cpu 1
+mem 1124
+cpu 1
+mem 2148
+cpu 1
+mem 5220
+cpu 1
+mem 1124
+cpu 1
+mem 2148
+cpu 1
+mem 3172
+cpu 1
+mem 4196
+cpu 1
+mem 5220
+cpu 1
+fim
+
+processo P2 0 2
+thread
+cpu 20
+fim

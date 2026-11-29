@@ -1,0 +1,25 @@
+# Operações de arquivo: criar, abrir, escrever, ler, listar, fechar e remover (inclusive erros).
+processo P1 0 1
+thread
+arq mkdir /dados
+arq criar /dados/a.txt 4
+arq abrir /dados/a.txt
+arq escrever /dados/a.txt 2
+cpu 1
+arq ler /dados/a.txt 2
+arq listar /dados
+arq fechar /dados/a.txt
+arq remover /dados/a.txt
+arq listar /dados
+fim
+
+processo P2 3 2
+thread
+arq criar /dados/b.txt 3
+arq abrir /dados/b.txt
+arq ler /dados/b.txt 5      # erro: além do fim do arquivo
+arq remover /dados/b.txt    # erro: arquivo aberto
+arq fechar /dados/b.txt
+arq remover /dados/b.txt
+arq abrir /dados/c.txt      # erro: não existe
+fim

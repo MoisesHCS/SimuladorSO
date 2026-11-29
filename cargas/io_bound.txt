@@ -1,0 +1,34 @@
+# Carga limitada por E/S: surtos curtos de CPU entre muitas operações de disco/terminal.
+processo P1 0 2
+thread
+cpu 2
+es disco 3
+cpu 1
+es terminal 4
+cpu 1
+fim
+
+processo P2 1 1
+thread
+cpu 1
+es disco 2
+cpu 2
+es disco 2
+cpu 1
+fim
+
+processo P3 2 3
+thread
+cpu 2
+es terminal 5
+cpu 1
+fim
+
+processo P4 3 2
+thread
+cpu 1
+esn terminal 3     # não bloqueante: a thread continua na CPU
+cpu 2
+es disco 4
+cpu 1
+fim
