@@ -14,12 +14,6 @@ nunca usa o relógio real da máquina.
 - Anderson Pantolfi Moraes — RA: 114426
 - Gabriel Vinícius Krebski — RA: 115442
 
-## Ferramentas de apoio utilizadas
-
-> **Preencher antes da entrega.** A seção 15 da especificação exige que o grupo informe os
-> materiais e ferramentas de apoio usados, conforme as orientações da disciplina. Descrevam aqui,
-> com honestidade, o que foi usado (por exemplo, assistentes de IA) e para quê.
-
 ## Como compilar e executar
 
 Requisito: .NET SDK 8.0. O projeto não usa nenhuma biblioteca externa.
